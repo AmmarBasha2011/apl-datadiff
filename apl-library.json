@@ -1,0 +1,20 @@
+{
+  "name": "datadiff",
+  "package": "datadiff",
+  "version": "1.0.0",
+  "title": "مكتبة datadiff — مكتبة datadiff للغة APL للغة APL",
+  "description": "مكتبة datadiff للغة APL. كلمات عربية للغة APL تلف حزمة datadiff.",
+  "entry": "datadiff_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datadiff"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datadiff"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datadiff"
+}
