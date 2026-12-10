@@ -3,7 +3,7 @@
  "package": "datadiff",
  "version": "1.0.0",
  "title": "مكتبة datadiff للغة APL",
- "description": "مكتبة datadiff للغة APL. كلمات عربية للغة APL تلف حزمة datadiff.",
+ "description": "فروق مقروءة بين هياكل بيانات بايثون بأسماء عربية: إدراج العناصر ومقارنتها.",
  "entry": "datadiff_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
